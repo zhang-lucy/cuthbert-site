@@ -1,3 +1,4 @@
+@import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700";
 
 h1{
   margin-top: 50px;
@@ -34,8 +35,6 @@ body {
 	height: 100%
 }
 
-*/
-@import "https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700";
 
 
 html, body {
